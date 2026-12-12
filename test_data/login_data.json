@@ -1,0 +1,18 @@
+{
+    "valid_user":
+    {
+        "username":"",
+        "password":""
+    },
+    "Invalid user":
+    {
+        "user_invalid":"",
+        "password_invalid":""
+    },
+    "No_password":
+    {
+        "Username":"Hemanth",
+        "passwors":"    "
+    }
+
+}

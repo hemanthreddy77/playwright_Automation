@@ -1,0 +1,17 @@
+{
+  "name": "playwrigth_scratch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.11",
+    "cross-env": "^10.1.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
