@@ -1,13 +1,13 @@
 {
     "valid_user":
     {
-        "username":"",
-        "password":""
+        "username":"Hemanth",
+        "password":"Hemanth"
     },
-    "Invalid user":
+    "Invalid_user":
     {
-        "user_invalid":"",
-        "password_invalid":""
+        "user_invalid":"Hemanth",
+        "password_invalid":"Hemanth"
     },
     "No_password":
     {
