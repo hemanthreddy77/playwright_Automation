@@ -30,3 +30,29 @@ export class loginPage{
     }
     
 }
+
+export class LogoutPage {
+
+    readonly page: Page;
+    readonly logout_button: Locator;
+    readonly logout_message: Locator;
+
+    constructor(page: Page) {
+        this.page = page;
+        this.logout_button = page.locator("#Logoutbutton");
+        this.logout_message = page.locator("#LoggedOffSuccessful");
+    }
+
+    async logout() {
+        await this.logout_button.click();
+    }
+
+    async verify_logout() {
+        await this.logout_message.waitFor();
+    }
+}
+
+
+
+
+
